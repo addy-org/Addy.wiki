@@ -1,7 +1,7 @@
-Welcome to the Addy-Android wiki!
+Welcome to the Addy wiki!
 ## Introduction
 
-You can contribute to Addy-Smart-Addresses/Addy-Android by opening a Pull Request.
+You can contribute to Addy-Smart-Addresses/Addy by opening a Pull Request.
 
 If your are new to git or github, the following articles may help you:
 
