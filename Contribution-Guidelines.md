@@ -11,7 +11,7 @@ If your are new to git or github, the following articles may help you:
 
 * See "Refining patches using git":https://github.com/erlang/otp/wiki/Refining-patches-using-git for an introduction to cleaning up git branches.
 
-h2. Setting up user information
+## Setting up user information
 
 Please have git setup with consistent user information before sending a patch. Preferably with your real name and a working email address.
 
@@ -22,13 +22,13 @@ git config --global user.name "Your Name Comes Here"
 git config --global user.email you@yourdomain.example.com
 </pre>
 
-h2. Fixing a bug
+## Fixing a bug
 
 * In most cases, pull requests for bug fixes should be based on the @maint@ branch. There are exceptions, for example corrections to bugs that have been introduced in the @master@ branch.
 
 * Write a test case *before* fixing the bug (so that you will know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
 
-h2. Adding a new feature
+## Adding a new feature
 
 * In most cases, pull requests for new features should be based on the @master@ branch.
 
@@ -49,13 +49,13 @@ h2. Before you submit your pull request
 * Make sure existing test cases don't fail. It is not necessary to run all tests (that would take many hours), but you should at least run the tests for the application you have changed. See "Running tests":https://github.com/erlang/otp/wiki/Running-tests.
 
 * Make sure that your branch contains clean commits:
-** Follow the guidelines for [[Writing good commit messages]].
-** Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of changes and should be separated into several commits.
-** Don't merge @maint@ or @master@ into your branch. Use @git rebase@ if you need to resolve merge conflicts or include the latest changes.
-** To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
-** Check for unnecessary whitespace before committing with @git diff --check@.
+  * Follow the guidelines for [[Writing good commit messages]].
+  * Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of changes and should be separated into several commits.
+  * Don't merge @maint@ or @master@ into your branch. Use @git rebase@ if you need to resolve merge conflicts or include the latest changes.
+  * To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
+  * Check for unnecessary whitespace before committing with @git diff --check@.
 
 * Check your coding style:
-** Make sure your changes follow the coding and indentation style of the code surrounding your changes.
-** Do not commit commented-out code or files that are no longer needed. Remove the code or the files.
-** In most code (Erlang and C), indentation is 4 steps. Indentation using only spaces is preferred. If you indent using a combination of space and tabs, remember that *tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
+  * Make sure your changes follow the coding and indentation style of the code surrounding your changes.
+  * Do not commit commented-out code or files that are no longer needed. Remove the code or the files.
+  * In most code (Erlang and C), indentation is 4 steps. Indentation using only spaces is preferred. If you indent using a combination of space and tabs, remember that *tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
